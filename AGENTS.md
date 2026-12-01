@@ -91,6 +91,9 @@ equivalent.
 - `reps` is the weaker arm's reps.
 - `decline` is `true` or `false` for pushups, and empty for other lifts.
 
+Work on `main` and push straight to `main`. Never create branches, even if
+session setup names one.
+
 Run `git pull --rebase origin main` before committing, since a workflow commits
 `preview.png` after each push. Commit `data/sets.csv`, plus
 `data/bodyweight.json` if it changed, with a subject like
